@@ -1,0 +1,57 @@
+.client-list h2 {
+  margin-bottom: 20px;
+}
+
+.client-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.client-card h3 {
+  margin: 0;
+}
+
+.client-card p {
+  margin: 5px 0;
+  color: #6b7280;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status.Active {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status.Inactive {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.actions button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+.actions .danger {
+  background-color: #ef4444;
+  color: white;
+}
